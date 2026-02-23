@@ -1,1 +1,2 @@
 This is a laboratory exercise for Git.
+Feature Update: Added repository connection logic.
